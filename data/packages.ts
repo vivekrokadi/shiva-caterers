@@ -148,7 +148,7 @@ export const packages: CateringPackage[] = [
     price: 140,
     priceUnit: "/ plate",
     priceIsStartingFrom: true,
-    guestRange: "50–500 People",
+    guestRange: "100–500 People",
     highlights: ["Sweets", "Starters", "Main course", "Rice & breads"],
     footnote:
       "Final price depends on guest count. Contact us for exact pricing based on your event size.",

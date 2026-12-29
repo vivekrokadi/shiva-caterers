@@ -34,7 +34,7 @@ export const faqs: Faq[] = [
   {
     question: "Is there a minimum guest count for a booking?",
     answer:
-      "Our Classic package is structured for 50–100 guests. For smaller or larger gatherings, get in touch and we'll let you know what's possible.",
+      "Our Classic package is structured for 100 - 200 guests. For smaller or larger gatherings, get in touch and we'll let you know what's possible.",
   },
 //   {
 //     question: "How far in advance should I book?",
